@@ -1,4 +1,4 @@
-# 📚 Book Management System (C++ Data Structures)
+# Book Management System (C++ Data Structures)
 
 A console-based application to manage book records, written in **C++**.
 Built as a **Data Structures** semester project (December 2023).
@@ -9,7 +9,7 @@ and a **genre-based recommendation system**. All data structures are
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
@@ -30,7 +30,7 @@ and a **genre-based recommendation system**. All data structures are
 
 ---
 
-## 🧱 Data Structures Used
+## Data Structures Used
 
 | Data Structure | File | Used for | Time |
 |---|---|---|---|
@@ -60,7 +60,7 @@ There are three ways to get recommendations:
 
 ---
 
-## 🧠 OOP Concepts Used
+## OOP Concepts Used
 
 - **Classes and Objects:** `Book`, `BookList`, `BookAVL`, `MaxHeap`, `Library`
 - **Encapsulation:** private data with getters and setters
@@ -71,7 +71,7 @@ There are three ways to get recommendations:
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 BookManagementSystem/
@@ -96,7 +96,7 @@ so no file is added twice.
 
 ---
 
-## ▶️ How to Run
+## How to Run
 
 > **Note:** Compile only `main.cpp`. It already includes all other files.
 
@@ -122,7 +122,7 @@ Delete `books.txt` to start fresh.
 
 ---
 
-## 🖥️ Sample Output
+## Sample Output
 
 **View all books**
 ```
@@ -159,7 +159,7 @@ ID    Title                       Author              Genre            Year  Rat
 
 ---
 
-## 🛠️ Technologies
+## Technologies
 
 - **Language:** C++ (C++11)
 - **Concepts:** Data Structures, Object Oriented Programming, File Handling
@@ -167,6 +167,6 @@ ID    Title                       Author              Genre            Year  Rat
 
 ---
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
